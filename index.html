@@ -33,9 +33,7 @@
             <img src="pizza-pepperoni.png"></img>
         </div>
         <div>
-            <p>
-                PROMOÇÃO!!!<br>R$25 PIZZA GRANDE!!!</br>
-            </p>
+            <p>PROMOÇÃO!!!<br>R$25 PIZZA GRANDE!!!</br></p>
         </div>
     </section>
 
@@ -44,9 +42,7 @@
             <img src="marcador-local.png"></img>
         </div>
         <div>
-            <p>
-                Algum Lugar, Curitiba, PR
-            </p>
+            <p>Algum Lugar, Curitiba, PR</p>
         </div>
     </section>
 
@@ -57,17 +53,37 @@
         <div class="card">
             <img src="whatsapp.png">
         </div>
-        <p>
-            +55 6767-6767
-        </p>
+        <p>+55 41 6767-6767</p>
     </section>
-</body>
+
+    <section id="cardapio" class="cardapio">
+        <div class="container-1">
+            <img src="pepperoni.webp">
+            <div class="texto-1">
+                <p>R$ 35<br>Pepperoni... A clássica americana apimentada</p>
+            </div>
+        </div>
+        <div class="container-2">
+            <img src="marguerita.jpg">
+            <div class="texto-2">
+                <p>R$ 35<br>Marguerita... A original italiana, refinada e saborosa</p>
+            </div>
+        </div>
+        <div class="container-3">
+            <img src="quatro-queijos.jpg">
+            <div class="texto-3">
+                <p>R$ 35<br>Quatro Queijos... A clássica brasileira para todos os gostos</p>
+            </div>
+        </div>
+    </section>
     <script>
         const btn = document.getElementById("menu-toggle");
         const menu = document.getElementById("menu");
 
         btn.addEventListener("click", () => {
-            menu.classList.toggle("active");
+          menu.classList.toggle("active");
         });
     </script>
+</body>
+
 </html>
