@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="p-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock 'N Pizza</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Link Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="card">
+            <img src="pizza-logo.png">
+        </div>
+        <h1>Rock 'N Pizza</h1>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div> 
+        <nav class="menu" id="menu"> 
+            <a href="#cardapio"><img src="menu.png" class="menu-img"></a>
+            <img src="pizza-logo.png" class="pizza-logo">
+        </nav>
+    </header>
+    <div class="overlay-menu" id="overlay"></div>
+
+    <section class="promocao">
+        <div class="card">
+            <img src="pizza-pepperoni.png"></img>
+        </div>
+        <div>
+            <p>
+                PROMOÇÃO!!!<br>R$25 PIZZA GRANDE!!!</br>
+            </p>
+        </div>
+    </section>
+
+    <section class="local">
+        <div class="card">
+            <img src="marcador-local.png"></img>
+        </div>
+        <div>
+            <p>
+                Algum Lugar, Curitiba, PR
+            </p>
+        </div>
+    </section>
+
+    <section class="contato">
+        <div class="card">
+            <img src="motorbike.png">
+        </div>
+        <div class="card">
+            <img src="whatsapp.png">
+        </div>
+        <p>
+            +55 6767-6767
+        </p>
+    </section>
+</body>
+    <script>
+        const btn = document.getElementById("menu-toggle");
+        const menu = document.getElementById("menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("active");
+        });
+    </script>
+</html>
